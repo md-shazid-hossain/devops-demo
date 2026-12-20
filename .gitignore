@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+
+**/node_modules/
+**/vendor/
+**/.next/
+**/database/*.sqlite*
+
+*.log
